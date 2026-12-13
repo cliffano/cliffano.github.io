@@ -2,6 +2,10 @@
 
 Code + Coffee
 
+### Content Management
+
+* [![Build Status](https://github.com/cliffano/ae86/actions/workflows/ci-workflow.yaml/badge.svg)](https://github.com/cliffano/ae86/actions?query=workflow%3ACI) [AE86](https://github.com/cliffano/ae86) - Old school static website generator
+
 ### CI/CD
 
 * [![Build Status](https://github.com/cliffano/command-docker-action/actions/workflows/ci-workflow.yaml/badge.svg)](https://github.com/cliffano/command-docker-action/actions?query=workflow%3ACI) [Command Docker GitHub Action](https://github.com/cliffano/command-docker-action) - A simple GitHub Action for running a shell command via a Docker container
