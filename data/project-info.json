@@ -12,6 +12,13 @@
 				"description": "Old school static website generator"
 			}
 		],
+		"Build Tool: [
+			{
+				"id": "bob",
+				"name": "Bob",
+				"description": "Minimalist-omakase build tool for node.js projects"
+			}
+		],
 		"Package Management": [
 			{
 				"id": "pkjutil",
