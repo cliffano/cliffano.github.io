@@ -5,6 +5,20 @@
 		"description": "Code + Coffee"
 	},
 	"repositories": {
+		"Web Content Management": [
+			{
+				"id": "ae86",
+				"name": "AE86",
+				"description": "Old school static website generator"
+			}
+		],
+		"Package Management": [
+			{
+				"id": "pkjutil",
+				"name": "PkjUtil",
+				"description": "Package.json utility tool"
+			}
+		],
 		"CI/CD": [
 			{
 				"id": "command-docker-action",
