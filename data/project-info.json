@@ -12,7 +12,7 @@
 				"description": "Old school static website generator"
 			}
 		],
-		"Build Tool: [
+		"Build Tool": [
 			{
 				"id": "bob",
 				"name": "Bob",
